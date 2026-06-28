@@ -1,0 +1,28 @@
+# --- Środowisko wirtualne i system ---
+venv/
+.venv/
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+
+# --- Dane i wrażliwe pliki ---
+# Nie chcemy wrzucać żadnych plików Excela z danymi (hashowanymi lub surowymi)
+*.xlsx
+*.xls
+*.csv
+
+# Nie wrzucamy plików z hasłami i kluczami API
+.env
+
+# --- Modele i chmura ---
+# Jeśli modele trzymasz w chmurze, nie musisz ich trzymać lokalnie w repozytorium
+*.pkl
+latest.txt
+
+# --- Logs i tymczasowe ---
+*.log
+
+# ---notebooki
+*.ipynb
+
+.vscode/

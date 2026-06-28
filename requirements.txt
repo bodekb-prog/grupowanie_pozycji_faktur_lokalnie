@@ -1,0 +1,7 @@
+streamlit
+pandas
+boto3
+scikit-learn
+openpyxl
+python-dotenv
+joblib
